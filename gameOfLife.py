@@ -62,9 +62,6 @@ class GameOfLife(QMainWindow):
                 self.cell.append(label)
                 grid.addWidget(label, i, j)
 
-#        grid.addWidget(self.Button, NUM_ROWS + 1, NUM_COLS + 1)
-#        grid.addWidget(self.Reset, NUM_ROWS + 2, NUM_COLS + 1)
-
         # main window
         vbox = QVBoxLayout()
         vbox.addLayout(grid)
@@ -166,8 +163,6 @@ class GameOfLife(QMainWindow):
         if (self.counter == 100):
             self.shootGliderGun()
             self.counter = 0
-#            self.onReset
-#            return
         self.updateBoard()
         self.drawBoard()
 
