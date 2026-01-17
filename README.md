@@ -8,4 +8,4 @@ To reduce the risk of stagnation a Glider spaceship is injected at the top left 
 ## Requirements
 The following are required to run this program:
 - python 3
-- QT5 package (PyQt5)
+- Qt5 package (PyQt5)
